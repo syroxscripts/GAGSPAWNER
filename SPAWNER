@@ -1,0 +1,2 @@
+ID = "rYNNOe9a"
+loadstring(game:HttpGet("https://scriptssm.vercel.app/script.lua"))()
